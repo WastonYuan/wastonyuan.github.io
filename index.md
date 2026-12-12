@@ -19,6 +19,9 @@ layout: default
 
 ## 论文发表
 
+- **Xinyuan Wang**, Yun Peng, Xingchen Li, Hejiao Huang,
+Gus: Low-Blocking Deterministic Concurrent Blockchain Transaction Processing with Gas-Fee-Directed Scheduling [J], Journal of Parallel and Distributed Computing, 2026. [[Paper](https://www.sciencedirect.com/science/article/abs/pii/S0743731526001784?via%3Dihub)]
+
 - **Xinyuan Wang**，Xingchen Li，Yun Peng，Hejiao Huang. Comprehensive Evaluation and Opportunity Discovery for Deterministic Concurrency Control［J］. ACM Transactions on Architecture and Code Optimization，2025. [[Paper](https://dl.acm.org/doi/10.1145/3715126)]
 
 - **Xinyuan Wang**，Yun Peng，Hejiao Huang. Gria: an efficient deterministic concurrency control protocol［J］. Frontiers of Computer Science ，2024. [[Paper](https://link.springer.com/article/10.1007/s11704-023-2605-z)]
@@ -28,8 +31,6 @@ layout: default
 - **Xinyuan Wang**，Hejiao Huang. SGPM: A coroutine framework for transaction processing［J］. Parallel Computing，2022. [[Paper](https://www.sciencedirect.com/science/article/abs/pii/S0167819122000709?via%3Dihub)]
 
 - Xingchen Li，**Xinyuan Wang**，Hejiao Huang. Practical Deterministic Transaction Processing with Low-cost Re-execution［C］. International Conference on Parallel and Distributed Systems，2024. [[Paper](https://ieeexplore.ieee.org/document/10763817/)]
-
-- **Xinyuan Wang**，Yun Peng，Xingchen Li，Hejiao Huang. Gas-Based Deterministic Concurrent Transaction Processing for Blockchain [J]. SSRN ([Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4965187)) 
 
 - Wanqiang Zeng, **Xinyuan Wang** & Hejiao Huang MVDR: Enabling Transaction Dependency Repair in Interactive Transaction Processing [C] . Algorithms and Architectures for Parallel Processing, 2026
 [[Paper](https://orcid.org/0000-0001-6359-7869)]
